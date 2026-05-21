@@ -1,0 +1,19 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/about": "pages/about.html",
+  "/auth/_constants": "pages/auth/_constants.html",
+  "/auth/_types": "pages/auth/_types.html",
+  "/api/trpc/[trpc]": "pages/api/trpc/[trpc].js",
+  "/auth/_views/sign-in": "pages/auth/_views/sign-in.html",
+  "/auth/_views/sign-up": "pages/auth/_views/sign-up.html",
+  "/auth/_views/sign-in/ui": "pages/auth/_views/sign-in/ui.html",
+  "/auth/_views/sign-up/ui": "pages/auth/_views/sign-up/ui.html",
+  "/faq": "pages/faq.html",
+  "/": "pages/index.html",
+  "/auth/[kind]": "pages/auth/[kind].js",
+  "/deputies/[id]": "pages/deputies/[id].js",
+  "/assemblies/[id]": "pages/assemblies/[id].js",
+  "/_document": "pages/_document.js",
+  "/404": "pages/404.html"
+}

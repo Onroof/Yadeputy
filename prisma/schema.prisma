@@ -1,0 +1,175 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserKind {
+  USER
+  DEPUTY
+}
+
+enum Sex {
+  MALE
+  FEMALE
+}
+
+// Регион
+model Region {
+  id       String   @id @default(uuid())
+  name     String
+  deputies Deputy[]
+}
+
+// Зак собрание
+model Assembly {
+  id             String         @id @default(uuid())
+  name           String
+  link           String
+  news_link      String
+  laws_link      String
+  deputies       Deputy[]
+  comments       Comment[]
+  constitiencies Constituency[]
+
+  saved_on_users UserSavedAssembily[]
+  user_ratings   UserAssemblyRating[]
+}
+
+// Округ
+model Constituency {
+  id          String   @unique @default(uuid())
+  assembly_id String
+  number      String
+  deputies    Deputy[]
+  assembly    Assembly @relation(fields: [assembly_id], references: [id])
+
+  @@unique([number, assembly_id], map: "UserDeputyRating_number_assemblyId_unique_constraint")
+}
+
+// партия
+model Fraction {
+  id       String   @id @default(uuid())
+  name     String
+  deputies Deputy[]
+}
+
+// Депутат
+model Deputy {
+  id              String  @id @default(uuid())
+  birth_year      Int?
+  image_url       String?
+  name            String
+  region_id       String
+  assembly_id     String
+  fraction_id     String?
+  constituency_id String?
+  bio             String?
+  email           String?
+  news_link       String?
+
+  comments       Comment[]
+  saved_on_users UserSavedDeputy[]
+  user_ratings   UserDeputyRating[]
+
+  region       Region        @relation(fields: [region_id], references: [id])
+  assembly     Assembly      @relation(fields: [assembly_id], references: [id])
+  constituency Constituency? @relation(fields: [constituency_id], references: [id])
+  fraction     Fraction?     @relation(fields: [fraction_id], references: [id])
+}
+
+model User {
+  id         String    @id @default(uuid())
+  avatar_url String?
+  login      String?
+  password   String
+  email      String
+  phone      String?
+  birth_date DateTime?
+  sex        Sex?
+  kind       UserKind  @default(value: USER)
+
+  comments         Comment[]
+  refrehTokens     RefreshToken[]
+  saved_deputies   UserSavedDeputy[]
+  saved_assemblies UserSavedAssembily[]
+  deputy_ratings   UserDeputyRating[]
+  assembly_ratings UserAssemblyRating[]
+}
+
+model UserSavedDeputy {
+  user_id    String
+  deputy_id  String
+  created_at DateTime @default(now())
+
+  deputy Deputy @relation(fields: [deputy_id], references: [id])
+  user   User   @relation(fields: [user_id], references: [id])
+
+  @@unique([user_id, deputy_id], map: "UserSavedDeputy_userId_deputyId_unique_constraint")
+}
+
+model UserSavedAssembily {
+  user_id     String
+  assembly_id String
+  created_at  DateTime @default(now())
+
+  assembly Assembly @relation(fields: [assembly_id], references: [id])
+  user     User     @relation(fields: [user_id], references: [id])
+
+  @@unique([user_id, assembly_id], map: "UserSavedAssembly_userId_assemblyId_unique_constraint")
+}
+
+model UserDeputyRating {
+  user_id    String
+  deputy_id  String
+  created_at DateTime @default(now())
+  value      Int
+
+  deputy Deputy @relation(fields: [deputy_id], references: [id])
+  user   User   @relation(fields: [user_id], references: [id])
+
+  @@unique([user_id, deputy_id], map: "UserDeputyRating_userId_deputyId_unique_constraint")
+}
+
+model UserAssemblyRating {
+  user_id     String
+  assembly_id String
+  created_at  DateTime @default(now())
+  value       Int
+
+  assembly Assembly @relation(fields: [assembly_id], references: [id])
+  user     User     @relation(fields: [user_id], references: [id])
+
+  @@unique([user_id, assembly_id], map: "UserAssemblyRating_userId_deputyId_unique_constraint")
+}
+
+model Comment {
+  id          String   @id @default(uuid())
+  deputy_id   String?
+  assembly_id String?
+  author_id   String
+  reply_to_id String?
+  message     String
+  created_at  DateTime @default(now())
+
+  reply_to Comment?  @relation("CommentReplies", fields: [reply_to_id], references: [id])
+  replies  Comment[] @relation("CommentReplies")
+  author   User      @relation(fields: [author_id], references: [id])
+  assembly Assembly? @relation(fields: [assembly_id], references: [id])
+  deputy   Deputy?   @relation(fields: [deputy_id], references: [id])
+}
+
+model RefreshToken {
+  user_id String
+  token   String
+
+  user User @relation(fields: [user_id], references: [id])
+
+  @@unique([user_id, token], map: "RefreshTokens_userId_token_unique_constraint")
+}

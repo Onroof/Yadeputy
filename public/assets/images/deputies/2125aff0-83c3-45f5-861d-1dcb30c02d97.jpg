@@ -1,0 +1,2671 @@
+<!DOCTYPE html>
+<html lang="ru" class="bx-core bx-no-touch bx-no-retina bx-chrome">
+<head>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(69408913, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/69408913" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+	<meta http-equiv="Content-Type" content="text/html;">
+	<title>Ярославская областная Дума</title>
+	<meta charset="UTF-8">
+	<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="robots" content="index, follow" />
+<link href="/bitrix/cache/css/s1/duma/template_e8f59221571ca3c5c8371e5d2501918c/template_e8f59221571ca3c5c8371e5d2501918c_v1.css?16569476935084" type="text/css"  data-template-style="true" rel="stylesheet" />
+<script type="text/javascript">if(!window.BX)window.BX={};if(!window.BX.message)window.BX.message=function(mess){if(typeof mess==='object'){for(let i in mess) {BX.message[i]=mess[i];} return true;}};</script>
+<script type="text/javascript">(window.BX||top.BX).message({'JS_CORE_LOADING':'Загрузка...','JS_CORE_NO_DATA':'- Нет данных -','JS_CORE_WINDOW_CLOSE':'Закрыть','JS_CORE_WINDOW_EXPAND':'Развернуть','JS_CORE_WINDOW_NARROW':'Свернуть в окно','JS_CORE_WINDOW_SAVE':'Сохранить','JS_CORE_WINDOW_CANCEL':'Отменить','JS_CORE_WINDOW_CONTINUE':'Продолжить','JS_CORE_H':'ч','JS_CORE_M':'м','JS_CORE_S':'с','JSADM_AI_HIDE_EXTRA':'Скрыть лишние','JSADM_AI_ALL_NOTIF':'Показать все','JSADM_AUTH_REQ':'Требуется авторизация!','JS_CORE_WINDOW_AUTH':'Войти','JS_CORE_IMAGE_FULL':'Полный размер'});</script>
+
+<script type="text/javascript" src="/bitrix/js/main/core/core.min.js?1656933399216224"></script>
+
+<script>BX.setJSList(['/bitrix/js/main/core/core_ajax.js','/bitrix/js/main/core/core_promise.js','/bitrix/js/main/polyfill/promise/js/promise.js','/bitrix/js/main/loadext/loadext.js','/bitrix/js/main/loadext/extension.js','/bitrix/js/main/polyfill/promise/js/promise.js','/bitrix/js/main/polyfill/find/js/find.js','/bitrix/js/main/polyfill/includes/js/includes.js','/bitrix/js/main/polyfill/matches/js/matches.js','/bitrix/js/ui/polyfill/closest/js/closest.js','/bitrix/js/main/polyfill/fill/main.polyfill.fill.js','/bitrix/js/main/polyfill/find/js/find.js','/bitrix/js/main/polyfill/matches/js/matches.js','/bitrix/js/main/polyfill/core/dist/polyfill.bundle.js','/bitrix/js/main/core/core.js','/bitrix/js/main/polyfill/intersectionobserver/js/intersectionobserver.js','/bitrix/js/main/lazyload/dist/lazyload.bundle.js','/bitrix/js/main/polyfill/core/dist/polyfill.bundle.js','/bitrix/js/main/parambag/dist/parambag.bundle.js']);
+BX.setCSSList(['/bitrix/js/main/lazyload/dist/lazyload.bundle.css','/bitrix/js/main/parambag/dist/parambag.bundle.css']);</script>
+<script type="text/javascript">(window.BX||top.BX).message({'LANGUAGE_ID':'ru','FORMAT_DATE':'DD.MM.YYYY','FORMAT_DATETIME':'DD.MM.YYYY HH:MI:SS','COOKIE_PREFIX':'BITRIX_SM','SERVER_TZ_OFFSET':'0','UTF_MODE':'Y','SITE_ID':'s1','SITE_DIR':'/','USER_ID':'','SERVER_TIME':'1663781071','USER_TZ_OFFSET':'0','USER_TZ_AUTO':'Y','bitrix_sessid':'83ce5e6616a5826785ddb8f1108bd22e'});</script>
+
+
+<script type="text/javascript"  src="/bitrix/cache/js/s1/duma/kernel_main/kernel_main_v1.js?1656947694152850"></script>
+<script type="text/javascript">BX.setJSList(['/bitrix/js/main/session.js','/bitrix/js/main/pageobject/pageobject.js','/bitrix/js/main/core/core_window.js','/bitrix/js/main/core/core_fx.js','/bitrix/js/main/date/main.date.js','/bitrix/js/main/core/core_date.js','/bitrix/js/main/utils.js','/bitrix/templates/duma/components/bitrix/menu/horizontal_multilevel/script.js']);</script>
+<script type="text/javascript">BX.setCSSList(['/bitrix/templates/duma/components/bitrix/menu/horizontal_multilevel/style.css']);</script>
+<script>;window.ww_metrics_check=false;setInterval(function(){window.ww_metrics_check=false;},5000);function ww_metrics_postcheck(){if(!window.ww_metrics_check){window.ww_metrics_check=true;let request=new XMLHttpRequest();let formData='sessid='+BX.bitrix_sessid()+'&cur_page=/index.php&use_chat='+window.ww_is_webchat_show;request.responseType='json';request.open('POST','/bitrix/components/webway/metrics.simple/wwcheckmetrics.php',true);request.setRequestHeader('Content-type','application/x-www-form-urlencoded');request.addEventListener('readystatechange',function(){if(request.readyState===4 && request.status===200){let data=request.response;}});request.send(formData);}};document.addEventListener('mousemove',function(){ww_metrics_postcheck();});document.addEventListener('touchmove',function(){ww_metrics_postcheck();});document.addEventListener('scroll',function(){ww_metrics_postcheck();});window.addEventListener('beforeunload',function(){window.ww_metrics_check=false;ww_metrics_postcheck();});window.ww_metrics_check=false;setInterval(function(){window.ww_metrics_check=false;},5000);document.cookie="WW_BX_USER_ID=bx986a476aaff7189060c21215e975b030;path=/;max-age=946857600";</script>
+
+
+
+<script type="text/javascript"  src="/bitrix/cache/js/s1/duma/template_93b0665081a33d8e6295be7906d6241a/template_93b0665081a33d8e6295be7906d6241a_v1.js?1656947694845"></script>
+<script type="text/javascript">var _ba = _ba || []; _ba.push(["aid", "8b4b3a202d9fc31bcebf197f8d38c211"]); _ba.push(["host", "www.yarduma.ru"]); (function() {var ba = document.createElement("script"); ba.type = "text/javascript"; ba.async = true;ba.src = (document.location.protocol == "https:" ? "https://" : "http://") + "bitrix.info/ba.js";var s = document.getElementsByTagName("script")[0];s.parentNode.insertBefore(ba, s);})();</script>
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link href="/bitrix/templates/duma/css/font-awesome.min.css" type="text/css" rel="stylesheet" />
+    <link href="/bitrix/templates/duma/css/style.css" type="text/css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Rubik:300,300i,400,400i,500,500i,700,700i,900,900i&display=swap&subset=cyrillic" rel="stylesheet">
+    <link href="/bitrix/templates/duma/css/jquery-ui.min.css" rel="stylesheet">
+    <link href="/bitrix/templates/duma/css/botstrap.css" type="text/css" rel="stylesheet">
+    <script src="/bitrix/templates/duma/js/core.min.js" type="text/javascript" ></script>
+    <link href="/bitrix/templates/duma/css/bootstrap-social.css" rel="stylesheet">
+    <link href="/bitrix/templates/duma/css/magnific-popup.css" rel="stylesheet">
+    <link href="/local/components/deputies/js/datatables.min.css" rel="stylesheet">
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
+    <![endif]-->
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="http://www.yarduma.ru/rss" />
+</head>
+<body>
+	<div id="panel"></div>
+	<div class="wrap">
+
+        <!-- Container begin -->
+		<div class="container">
+
+			<!-- Main Header Begin -->
+			<div style="margin-bottom:0px" class="navbar-inverse navbrand">
+				<div id="head" class="row">  
+					<div class="col-xs-2 col-sm-2 col-md-1 col-lg-1">
+						<a href="/"><img style="margin-top:20px; margin-bottom:20px" class="brand-image img-responsive" src="/bitrix/templates/duma/images/logo.png" ></a>
+					</div>
+					<div class="hidden-xs col-sm-7 col-md-6 col-lg-5">
+						<h1>Ярославская областная Дума</h1>
+						<p>Официальный сайт с 1 декабря 2020 года</p>
+					</div>
+					<div class="col-xs-10 hidden-sm hidden-md hidden-lg">
+						<h3 style="color:#000; padding-left:20px; margin-top:50px">Ярославская областная Дума</h3>
+						<p>Официальный сайт с 1 декабря 2020 года</p>
+					</div>
+
+					<div class="hidden-xs hidden-sm hidden-md hidden-lg">
+						<p><i class="glyphicon glyphicon-eye-close"></i> Версия для слабовидящих</p>
+					</div>
+
+					<div class="hidden-xs hidden-sm hidden-md col-lg-6 text-right">
+						<p>150000, г.Ярославль, Советская пл., д.1/19.</p>
+						<p>Телефон (4852)40-18-13, Факс (4852)32-77-75</p>
+						<p><a style="text-decoration:underline" href="#" id="specialButton"><i class="glyphicon glyphicon-eye-close"></i> <b>Версия для слабовидящих</b></a></p>
+
+						<ul class="social social-2x">
+							<li><a style="background-color:#003366" href="https://vk.com/yarduma" target="_blank"><i class="fa fa-vk"></i></a></li>
+							<!-- <li><a style="background-color:#003399" href="https://www.facebook.com/DumaYar" target="_blank"><i class="fa fa-facebook"></i></a></li>
+							<li><a style="background-color:#0099FF" href="http://twitter.com/yarduma" target="_blank"><i class="fa fa-twitter"></i></a></li> -->
+                            <li><a style="background-color:#cc0000" href="https://www.youtube.com/channel/UCBNXGA84Ue8Ee6zZFS_UKnw" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
+							<li><a style="background-color:#006666" href="mailto:duma@duma.yar.ru"><i class="fa fa-envelope-o"></i></a></li>
+                            <li><a style="background-color:#FE6700" href="/rss"><i class="fa fa-rss"></i></a></li>
+							<li style="padding-right:15px;"><a style="background-color:#006666" href="/search"><i class="glyphicon glyphicon-search"></i></a></li>
+						</ul>
+					</div>
+
+					<div class="hidden-xs hidden-sm col-md-5 hidden-lg">
+
+					</div>
+
+					<div class="hidden-xs col-sm-3 hidden-md hidden-lg">
+
+					</div>
+
+					<div class="col-xs-12 hidden-sm hidden-md hidden-lg text-right">
+						<p>150000, г.Ярославль, Советская пл., д.1/19.</p>
+                        <p>Телефон (4852)40-18-13, Факс (4852)32-77-75</p>
+						<p><a style="text-decoration:underline" href="#" id="specialButton2"><i class="glyphicon glyphicon-eye-close"></i> <b>Версия для слабовидящих</b></a></p>
+						<ul class="social social-2x">
+							<li><a style="background-color:#003366" href="https://vk.com/yarduma" target="_blank"><i class="fa fa-vk"></i></a></li>
+							<li><a style="background-color:#003399" href="https://www.facebook.com/DumaYar" target="_blank"><i class="fa fa-facebook"></i></a></li>
+							<li><a style="background-color:#0099FF" href="http://twitter.com/yarduma" target="_blank"><i class="fa fa-twitter"></i></a></li>
+                            <li><a style="background-color:#cc0000" href="https://www.youtube.com/channel/UCBNXGA84Ue8Ee6zZFS_UKnw" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
+							<li><a style="background-color:#006666" href="mailto:duma@duma.yar.ru"><i class="fa fa-envelope-o"></i></a></li>
+                            <li><a style="background-color:#FE6700" href="/rss"><i class="fa fa-rss"></i></a></li>
+							<li style="padding-right:15px;"><a style="background-color:#006666" href="/search"><i class="glyphicon glyphicon-search"></i></a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+            <!-- Main header end -->
+
+            <!-- Main menu begin -->
+            <div class="navbar navbar-default">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#responsive-menu">
+                        <span class="sr-only"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+
+                <div class="collapse navbar-collapse" id="responsive-menu">
+                    <div class="col-xs-8 col-sm-12 col-md-12 col-lg-12">
+                        <ul class="nav navbar-nav">
+
+
+	
+	
+					<li class="dropdown"><a href="/com_inform/" data-toggle="dropdown" aria-expanded="false" class="dropdown-toggle ">Общие сведения</a>
+                <ul class="dropdown-menu" role="menu">
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/com_inform/law_base/">Основы деятельности</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/com_inform/history/">История</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/com_inform/inform/">Дума VII созыва</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/com_inform/per_info/">Обязательная информация</a></li>
+			
+		
+	
+	
+
+			</ul></li>	
+	
+					<li class="dropdown"><a href="/structure/" data-toggle="dropdown" aria-expanded="false" class="dropdown-toggle ">Состав и структура</a>
+                <ul class="dropdown-menu" role="menu">
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/structure/manage/">Председатель Думы</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/structure/zampreddum/">Заместители Председателя Думы</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/structure/council/">Совет Думы</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/structure/represent/">Представитель от Думы в Совете Федерации Федерального Собрания Российской Федерации</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/structure/polrepresent/">Полномочные представители Думы</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/structure/commissions/">Комитеты</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/structure/fractions/">Депутатские объединения</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/structure/deputies/">Депутаты Думы</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/structure/apparat/">Аппарат Думы</a></li>
+			
+		
+	
+	
+
+			</ul></li>	
+	
+					<li class="dropdown"><a href="/activity/" data-toggle="dropdown" aria-expanded="false" class="dropdown-toggle ">Деятельность</a>
+                <ul class="dropdown-menu" role="menu">
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/activity/events/">Мероприятия</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/activity/plan/">Планы и отчёты</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/activity/awards/">Награды</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/activity/projects/">Проекты правовых актов, внесенные в Думу</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/activity/laws/">Законы и постановления, принятые Думой</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/activity/rate/">Оценка регулирующего воздействия</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/activity/initiatives/">Инициативы и обращения Думы в федеральные органы власти</a></li>
+			
+		
+	
+	
+
+			</ul></li>	
+	
+					<li class="dropdown"><a href="/analytics/" data-toggle="dropdown" aria-expanded="false" class="dropdown-toggle ">Информация и аналитика</a>
+                <ul class="dropdown-menu" role="menu">
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/analytics/browse/">Обзоры заседаний Думы</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/analytics/inform/">Информационно-аналитические материалы</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/analytics/reference/">Бюджетная аналитика</a></li>
+			
+		
+	
+	
+
+			</ul></li>	
+	
+					<li class="dropdown"><a href="/bodies/" data-toggle="dropdown" aria-expanded="false" class="dropdown-toggle ">Формируемые органы</a>
+                <ul class="dropdown-menu" role="menu">
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/bodies/control-count/">Контрольно-счетная палата</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/bodies/young_parl/">Собрание молодых законодателей Ярославской области</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/bodies/ombudsman/">Уполномоченные по правам</a></li>
+			
+		
+	
+	
+
+			</ul></li>	
+	
+					<li class="dropdown"><a href="/cooperation/" data-toggle="dropdown" aria-expanded="false" class="dropdown-toggle ">Взаимодействие</a>
+                <ul class="dropdown-menu" role="menu">
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/cooperation/par_cooper/">Межпарламентское сотрудничество</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/cooperation/selfmanage/">Местное самоуправление Ярославской области</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/cooperation/com_assembly/">Общественная палата Ярославской области</a></li>
+			
+		
+	
+	
+
+			</ul></li>	
+	
+					<li class="dropdown"><a href="/reception/" data-toggle="dropdown" aria-expanded="false" class="dropdown-toggle ">Обращения граждан</a>
+                <ul class="dropdown-menu" role="menu">
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/reception/law_base/">Порядок рассмотрения обращений</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/reception/zapros/">Справочная информация</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/reception/graph/">График приема граждан депутатами Думы</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/reception/send_message/">Обращения в Думу</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/reception/request/">Запрос информации</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/reception/inform/">Анализ работы с обращениями граждан</a></li>
+			
+		
+	
+	
+
+			</ul></li>	
+	
+					<li class="dropdown"><a href="/contacts/" data-toggle="dropdown" aria-expanded="false" class="dropdown-toggle ">Контакты</a>
+                <ul class="dropdown-menu" role="menu">
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/contacts/officials/">Руководство Думы</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/contacts/list_kom/">Комитеты и фракции</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/contacts/dep_pom/">Депутаты</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/contacts/app_list/">Аппарат Думы</a></li>
+			
+		
+	
+	
+
+	
+	
+		
+							<li><a href="/contacts/forpresse/">Информация для СМИ</a></li>
+			
+		
+	
+	
+
+	</ul></li>
+</ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Main menu end -->
+
+            <!-- Modal window begin -->
+            <div class="modal fade" id="myModal" role="dialog" tabindex="-1">
+                <div class="modal-dialog modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&#215;</button>
+                            <h4 class="modal-title" id="myModalLabel"></h4>
+                        </div>
+                        <div class="modal-body">
+
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-default" data-dismiss="modal">Закрыть</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Modal window end -->
+
+            <!-- Middle part begin -->
+            <div class="wrapper">
+                <div class="row">
+
+                    <!-- Content begin -->
+                    <div id="colleft" class="col-md-9 col-lg-9">
+                        
+
+
+
+    
+    <div class="row">
+        <div class="col-sm-12 col-md-12 col-lg-12">
+
+            <div id="carousel" class="carousel slide" data-interval="5000" data-ride="carousel">
+
+                <ol class="carousel-indicators">
+                                        <li class="active" data-target="#carousel" data-slide-to="0"></li>
+                                        <li data-target="#carousel" data-slide-to="1"></li>
+                                        <li data-target="#carousel" data-slide-to="2"></li>
+                                        <li data-target="#carousel" data-slide-to="3"></li>
+                                    </ol>
+
+                <div class="carousel-inner">
+
+                                        <div class="item active" style="height: 320px">
+                        <a href="/news/mikhail-evraev-vstupil-v-dolzhnost-gubernatora-yaroslavskoy-oblasti/"><img class="img-responsive" border="0" src="/upload/iblock/dab/k89tyloayrljx76ea767w4c2jk075l73/Снимок.JPG" style="margin: 0px auto;"></a>
+                        <div class="carousel-caption">
+                            <h4>Михаил Евраев вступил в должность губернатора Ярославской области</h4>
+                            <p>19 сентября 2022</p>
+                        </div>
+                    </div>
+                                        <div class="item" style="height: 320px">
+                        <a href="/news/mikhail-borovitskiy-vsekh-kto-eshche-ne-sdelal-svoy-vybor-ya-priglashayu-na-izbiratelnye-uchastki/"><img class="img-responsive" border="0" src="/upload/iblock/a48/1m8xgbac011ud5zy9iyp7rvvek0bor8p/Снимок.JPG" style="margin: 0px auto;"></a>
+                        <div class="carousel-caption">
+                            <h4>Михаил Боровицкий: «Всех, кто еще не сделал свой выбор, я приглашаю на избирательные участки»</h4>
+                            <p>11 сентября 2022</p>
+                        </div>
+                    </div>
+                                        <div class="item" style="height: 320px">
+                        <a href="/news/deputaty-dumy-pozdravili-shkolnikov-yaroslavskoy-oblasti-s-nachalom-novogo-uchebnogo-goda/"><img class="img-responsive" border="0" src="/upload/iblock/bb0/891fuw9yhu1byaf2rul93xixfig1l2vp/Снимок.JPG" style="margin: 0px auto;"></a>
+                        <div class="carousel-caption">
+                            <h4>Депутаты Думы поздравили школьников Ярославской области с началом нового учебного года</h4>
+                            <p>2 сентября 2022</p>
+                        </div>
+                    </div>
+                                        <div class="item" style="height: 320px">
+                        <a href="/news/tabl/"><img class="img-responsive" border="0" src="/upload/iblock/fd1/l575d2gs949sk6ugoeko39go09x6tt4u/321.jpg" style="margin: 0px auto;"></a>
+                        <div class="carousel-caption">
+                            <h4>В Ярославле открыта мемориальная доска, посвященная Евгению Николаевичу Заяшникову</h4>
+                            <p>26 августа 2022</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#carousel" class="left carousel-control" data-slide="prev">
+                        <span class="glyphicon glyphicon-chevron-left"></span>
+                    </a>
+
+                    <a href="#carousel" class="right carousel-control" data-slide="next">
+                        <span class="glyphicon glyphicon-chevron-right"></span>
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- class="col-sm-12 col-xs-12 col-md-12 col-lg-12" -->
+    <div style="margin: 0px 15px 20px">
+        <div class="tabs-1">
+            <!-- tabs begin -->
+            <ul class="nav nav-tabs" role="tablist">
+                <li role="presentation" class="active">
+                    <a href="#newsfeed" aria-controls="newsfeed" role="tab" data-toggle="tab" aria-expanded="false">
+                        <h4>Новости</h4>
+                    </a>
+                </li>
+                <li role="presentation">
+                     <a href="#newsdepute" aria-controls="newsdepute" role="tab" data-toggle="tab" aria-expanded="false">
+                         <h4>Новости депутатов</h4>
+                     </a>
+                </li>
+                <li role="presentation">
+                    <a href="#newspublish" aria-controls="newspublish" role="tab" data-toggle="tab" aria-expanded="true">
+                         <h4>Публикации</h4>
+                    </a>
+                </li>
+            </ul>
+            <!-- tabs end -->
+
+            <!-- tabs content begin -->
+            <div class="tab-content">
+
+                <!-- newsfeed begin -->
+                <div role="tabpanel" class="tab-pane fade active in" style="padding-top:20px" id="newsfeed">
+                    <form method="get">
+                        <div class="row">
+                            <div id="filterCollapseNewsfeed" class="collapse row" style="margin-bottom: 20px">
+                                <div class="col-sm-2 col-md-2 col-lg-2"></div>
+                                <div class="col-sm-3 col-md-3 col-lg-3 text-center">
+                                    Дата публикации с: <input type="text" autocomplete="off" name="newsfeed_from" value="" class="form-control dpicker" placeholder="21.09.2022">
+                                </div>
+                                <div class="col-sm-2 col-md-2 col-lg-2"></div>
+                                <div class="col-sm-3 col-md-3 col-lg-3 text-center">
+                                    по: <input type="text" autocomplete="off" name="newsfeed_to" value="" class="form-control dpicker" placeholder="21.09.2022">
+                                </div>
+                                <div class="col-sm-2 col-md-2 col-lg-2"></div>
+                            </div>
+
+                            <div class="col-sm-10 col-md-11 col-lg-11">
+                                <div style="display: table;" class="input-group">
+                                    <input type="text" name="newsfeed_search" value="" class="form-control">
+                                    <span class="input-group-btn">
+                                        <input type="submit" class="btn btn-primary" value="Поиск">
+                                    </span>
+                                </div>
+                            </div>
+                            <div style="display: table;" class="col-sm-2 col-md-1 col-lg-1 text-right">
+                                <a role="button" data-toggle="collapse" href="#filterCollapseNewsfeed" aria-expanded="false" aria-controls="filterCollapseNewsfeed" class="btn btn-default">
+                                    <i class="glyphicon glyphicon-tasks"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <input type="hidden" name="newsfeed_page" value="1" />
+                    </form>
+                    
+                    
+    <div class="row">
+
+    
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/deputaty-otsenili-khod-realizatsii-programmy-kapremonta-v-rostove"><img src="/upload/iblock/3f1/l3j4blfmwiyyxr452rhn7gx5pl797azy/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/deputaty-otsenili-khod-realizatsii-programmy-kapremonta-v-rostove">Депутаты оценили ход реализации программы капремонта в Ростове</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">21</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Сегодня депутаты Думы оценили выполнение капремонта многоквартирных домов в Ростове Великом. Парламентарии провели здесь выездное совещание комитета&nbsp;Думы по жилищно-коммунальному комплексу, энергетике, экологии и природопользованию. Они посетили два дома, ремонт которых был выполнен в текущем году. На обоих объектах произведен ремонт крыши.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/v-oblastnoy-dume-obsudili-prodolzhenie-realizatsii-naibolee-vostrebovannykh-u-zhiteley-regiona-progr"><img src="/upload/iblock/251/ds0hoz319zsvlzqy0r206tev4z4s4y00/1.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/v-oblastnoy-dume-obsudili-prodolzhenie-realizatsii-naibolee-vostrebovannykh-u-zhiteley-regiona-progr">В областной Думе обсудили продолжение реализации наиболее востребованных у жителей региона программ  </a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">20</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Продолжение реализации в регионе наиболее
+востребованных и социально-значимых проектов обсуждали депутаты Думы на
+заседании Президиума регионального политсовета партии «Единая Россия».&nbsp;                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/deputaty-komiteta-podderzhali-predlozhenie-rasshirit-perechen-grazhdan-imeyushchikh-pravo-na-poluche"><img src="/upload/iblock/a42/46epbhv2guq0o7qx621nnunti4h4g0bo/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/deputaty-komiteta-podderzhali-predlozhenie-rasshirit-perechen-grazhdan-imeyushchikh-pravo-na-poluche">Депутаты комитета поддержали предложение расширить перечень граждан, имеющих  право на получение помощи при газификации жилых домов</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">20</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Изменения в Социальный кодекс, расширяющие перечень категорий граждан, имеющих право на получение помощи в газификации жилых домов, рассмотрели сегодня депутаты комитета по социальной, демографической политике, труду и занятости. Проект закона, внесенный главой региона&nbsp;<b>Михаилом Евраевым</b>, представил первый заместитель директора департамента труда и социальной поддержки населения&nbsp;<b>Алексей Шабалин</b>.&nbsp; &nbsp;                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/profilnyy-dumskiy-komitet-podderzhal-zakonoproekt-o-dopolnitelnom-soglashenii-po-rekonstruktsii-ulits"><img src="/upload/iblock/e12/2ujlihk3tsdyriza5l6e2av85ll2qmkq/3.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/profilnyy-dumskiy-komitet-podderzhal-zakonoproekt-o-dopolnitelnom-soglashenii-po-rekonstruktsii-ulits">Профильный думский комитет поддержал законопроект о дополнительном соглашении по реконструкции улицы Строителей в Тутаеве</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">20</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        На заседании думского комитета по&nbsp; экономической политике, инвестициям, промышленности и предпринимательству депутаты рассмотрели проект закона, в котором предлагается утвердить заключение дополнительного соглашения от 07.02.2022 к соглашению от 2020 года о&nbsp;софинансировании расходов областного бюджета и бюджета городского поселения Тутаев&nbsp; по строительству и реконструкции объектов инфраструктуры, необходимых для осуществления инвестиционных проектов в Тутаеве. Соглашение заключается между некоммерческой организацией «Фонд развития моногородов» и Ярославской областью.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/deputaty-komiteta-podderzhali-initsiativu-glavy-regiona-o-vvedenii-sotsialnykh-vyplat-dlya-priobrete"><img src="/upload/iblock/e38/lz72y2668m0fetd5lxtr7ff2s07vgyqh/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/deputaty-komiteta-podderzhali-initsiativu-glavy-regiona-o-vvedenii-sotsialnykh-vyplat-dlya-priobrete">Депутаты комитета поддержали инициативу главы региона о введении социальных выплат для приобретения жилья детьми-сиротами  </a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">20</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Депутаты комитета Думы по образованию, культуре, туризму, спорту и делам молодежи поддержали инициативу главы региона&nbsp;<b>Михаила Евраева</b>&nbsp;об установлении дополнительной меры поддержки для детей-сирот.&nbsp;                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/deputaty-profilnogo-komiteta-reshili-obratitsya-k-ministru-kultury-po-voprosam-remonta-professionaln"><img src="/upload/iblock/6cd/z1no0fq3h1qta3dn3x05zdrsnez01w7d/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/deputaty-profilnogo-komiteta-reshili-obratitsya-k-ministru-kultury-po-voprosam-remonta-professionaln">Депутаты профильного комитета решили обратиться к Министру культуры по вопросам ремонта профессиональных образовательных организаций в сфере культуры</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">20</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Депутаты Думы решили обратиться к министру культуры&nbsp;<b>Ольге Любимовой</b>&nbsp;по вопросам софинансирования из федерального бюджета капремонта образовательных организаций в сфере культуры, а также изменения правил предоставления субсидий на строительство учреждений культуры. Соответствующее решение сегодня было одобрено на комитете по образованию, культуре, туризму, спорту и делам молодежи.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/aleksandr-goncharov-my-dolzhny-rassmatrivat-ispolnenie-byudzheta-za-i-polugodie-iskhodya-iz-ekonomich"><img src="/upload/iblock/f22/vjbu8ah07pmbwijkibc8syvvpnqy6csf/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/aleksandr-goncharov-my-dolzhny-rassmatrivat-ispolnenie-byudzheta-za-i-polugodie-iskhodya-iz-ekonomich">Александр Гончаров: «Мы должны рассматривать исполнение бюджета за I полугодие исходя из экономического положения дел в стране»</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">20</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Сегодня на заседании&nbsp; комитета по бюджету, финансам и налоговой политике депутаты рассмотрели заключение Правительства РФ на проект ФЗ «О внесении изменений в ч.2 Налогового Кодекса РФ», вносимый в Госдуму Ярославской областной Думой.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/mikhail-evraev-vstupil-v-dolzhnost-gubernatora-yaroslavskoy-oblasti"><img src="/upload/iblock/c44/7f6pdgsnqlafmsmvb3mks7nxpjhu2yuq/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/mikhail-evraev-vstupil-v-dolzhnost-gubernatora-yaroslavskoy-oblasti">Михаил Евраев вступил в должность губернатора Ярославской области</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">19</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Сегодня в Ярославле состоялась торжественная церемония вступления в должность главы Ярославской области.&nbsp;                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/v-tekushchem-godu-iz-avariynogo-zhilishchnogo-fonda-dolzhno-byt-pereseleno-680-chelovek"><img src="/upload/iblock/130/nb4ixfneqlmgk295bqm52uc5gdoherm4/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/v-tekushchem-godu-iz-avariynogo-zhilishchnogo-fonda-dolzhno-byt-pereseleno-680-chelovek">В текущем году из аварийного жилищного фонда должно быть переселено 680 человек</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">16</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Сегодня на комитете Думы по градостроительству, транспорту, безопасности и качеству автомобильных дорог депутаты рассмотрели вопрос обеспечения населения в текущем году доступным и комфортным жильем. Было отмечено, что по итогам 8 месяцев этого года муниципальными образованиями из аварийного жилого фонда расселен 141 человек.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/nikolay-biruk-obyazatelno-rassmotrim-informatsiyu-o-kazhdom-obekte-v-programme-po-remontu-podezdnykh"><img src="/upload/iblock/860/t8xulams2n2tng76mui10k31xvqe44tp/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/nikolay-biruk-obyazatelno-rassmotrim-informatsiyu-o-kazhdom-obekte-v-programme-po-remontu-podezdnykh">Николай Бирук: «Обязательно рассмотрим информацию о каждом объекте в программе по ремонту подъездных путей к соцучреждениям»</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">16</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        На реализацию программы по развитию дорожного хозяйства в 2022 году предусмотрено 14,5 млрд р., 4,5 млрд из которых федеральные. Вопрос о промежуточных итогах исполнении госпрограммы рассмотрели сегодня депутаты профильного комитета.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/mikhail-borovitskiy-pozdravil-sotrudnikov-instituta-kachestva-syrya-i-pishchevykh-produktov-s-25-let"><img src="/upload/iblock/000/6cvgqph7784jlu7a3xk2dddimcfs14az/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/mikhail-borovitskiy-pozdravil-sotrudnikov-instituta-kachestva-syrya-i-pishchevykh-produktov-s-25-let">Михаил Боровицкий поздравил сотрудников института качества сырья и пищевых продуктов с 25-летием организации</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">16</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Сегодня состоялось торжественное мероприятие, посвященное празднованию 25-летия Ярославского государственного института качества сырья и пищевых продуктов. С поздравлениями руководства и коллектива выступили председатель Ярославской областной Думы&nbsp;<b>Михаил Боровицкий</b>, заместитель председателя Правительства<b>&nbsp;Валерий Холодов,</b><b> </b>руководители областных департаментов.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/razvitie-transportnogo-kompleksa-oblasti-v-tsentre-vnimaniya-deputatov-profilnogo-komiteta"><img src="/upload/iblock/3d6/k8jpjc984dgv8vx5r7k2w7hrth9upjoq/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/razvitie-transportnogo-kompleksa-oblasti-v-tsentre-vnimaniya-deputatov-profilnogo-komiteta">Развитие транспортного комплекса области – в центре внимания депутатов профильного комитета</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">16</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Итоги исполнения госпрограммы по развитию транспортного комплекса Ярославской области за прошедшие 8 месяцев сегодня оказались в центре внимания депутатов комитета Думы по градостроительству, транспорту, безопасности и качеству автомобильных дорог.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/mikhail-borovitskiy-pozdravil-rukovodstvo-i-sotrudnikov-upravleniya-minyusta-po-yaroslavskoy-oblasti"><img src="/upload/iblock/f37/rhzk0lwut2gxair2zcqgz9x958tac5yo/1.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/mikhail-borovitskiy-pozdravil-rukovodstvo-i-sotrudnikov-upravleniya-minyusta-po-yaroslavskoy-oblasti">Михаил Боровицкий поздравил руководство и сотрудников Управления Минюста по Ярославской области с 220-летием со дня образования ведомства</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">14</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Председатель Думы<b>&nbsp;Михаил Боровицкий</b>&nbsp;поздравил руководство и сотрудников Управления Минюста по Ярославской области с 220-летием со дня образования ведомства и вручил наиболее отличившимся сотрудникам награды регионального парламента. Торжественное мероприятие состоялось сегодня в Губернаторском доме.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/v-sele-novyy-nekouz-zavershaetsya-stroitelstvo-ochistnykh-sooruzheniy"><img src="/upload/iblock/fb0/nfdt6iqk4ixfu44r95kk6hhg031uw6ae/image-13-09-22-06-31-2.jpeg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/v-sele-novyy-nekouz-zavershaetsya-stroitelstvo-ochistnykh-sooruzheniy">В селе Новый Некоуз завершается строительство очистных сооружений</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">14</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Заместитель председателя Думы&nbsp;<b>Ольга Хитрова</b>&nbsp;посетила с Новый Некоуз, где в рамках проекта по оздоровлению Волги завершается строительство очистных сооружений. Модернизированный комплекс мощнее предыдущего в два раза. Он способен переработать 750 кубов в сутки. Еще одно преимущество современного комплекса – автономная работа.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box" data-height="400">
+                    <div class="blog-header">
+                        <a href="/news/komitet-po-agrarnoy-politike-obsudil-informatsiyu-o-deyatelnosti-departamenta-lesnogo-khozyaystva-i-"><img src="/upload/iblock/499/csmf75xl17ihr5s74pjah5fvjvieivka/1.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/komitet-po-agrarnoy-politike-obsudil-informatsiyu-o-deyatelnosti-departamenta-lesnogo-khozyaystva-i-">Комитет по аграрной политике обсудил информацию о деятельности департамента лесного хозяйства и работы областной станции по борьбе с болезнями животных</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">13</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        О реализации положений регионального закона о ветеринарии и деятельности областной станции по борьбе с болезнями животных депутатам рассказал директор департамента ветеринарии&nbsp;<b>Александр Чавгун.</b>                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+    </div>
+        <ul class="pagination">
+                        <li class="active">
+            <a href="?newsfeed_page=1">1</a>        </li>
+                <li>
+            <a href="?newsfeed_page=2">2</a>        </li>
+                <li>
+            <a href="?newsfeed_page=3">3</a>        </li>
+                <li>
+            <span>...</span>        </li>
+                <li>
+            <a href="?newsfeed_page=320">320</a>        </li>
+                <li>
+            <a href="?newsfeed_page=321">321</a>        </li>
+                <li>
+            <a href="?newsfeed_page=322">322</a>        </li>
+                        <li class="next-page">
+            <a class="glyphicon glyphicon-chevron-right" data-page="2" href="?newsfeed_page=2"></a>
+        </li>
+            </ul>
+        
+
+                </div>
+                <!-- newsfeed end -->
+
+                <!-- news debute begin -->
+                <div role="tabpanel" class="tab-pane fade" style="padding-top:20px" id="newsdepute">
+                    <form method="get">
+                        <div class="row">
+                            <div id="filterCollapseNewsdepute" class="collapse row" style="margin-bottom: 20px">
+                                <div class="col-sm-2 col-md-2 col-lg-2"></div>
+                                <div class="col-sm-3 col-md-3 col-lg-3 text-center">
+                                    Дата публикации с: <input type="text" autocomplete="off" name="newsdepute_from" value="" class="form-control dpicker" placeholder="21.09.2022">
+                                </div>
+                                <div class="col-sm-2 col-md-2 col-lg-2"></div>
+                                <div class="col-sm-3 col-md-3 col-lg-3 text-center">
+                                    по: <input type="text" autocomplete="off" name="newsdepute_to" value="" class="form-control dpicker" placeholder="21.09.2022">
+                                </div>
+                                <div class="col-sm-2 col-md-2 col-lg-2"></div>
+                            </div>
+
+                            <div class="col-sm-10 col-md-11 col-lg-11">
+                                <div style="display: table;" class="input-group">
+                                    <input type="text"  name="newsdepute_search" value="" class="form-control">
+                                    <span class="input-group-btn">
+                                        <input type="submit" class="btn btn-primary" value="Поиск">
+                                    </span>
+                                </div>
+                            </div>
+                            <div style="display: table;" class="col-sm-2 col-md-1 col-lg-1 text-right">
+                                <a role="button" data-toggle="collapse" href="#filterCollapseNewsdepute" aria-expanded="false" aria-controls="filterCollapseNewsdepute" class="btn btn-default">
+                                    <i class="glyphicon glyphicon-tasks"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <input type="hidden" name="newsdepute_page" value="1" />
+                    </form>
+                                        
+    <div class="row">
+
+    
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/v-shkole-8-krasnoperekopskogo-rayona-otremontirovan-fasad-zdaniya"><img src="/upload/iblock/49a/iigik5f3skd8ayjcw34kq5vekih26tp8/2.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/v-shkole-8-krasnoperekopskogo-rayona-otremontirovan-fasad-zdaniya">В школе № 8 Красноперекопского района отремонтирован фасад здания</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">20</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        <p>
+	 В школе № 8 Красноперекопского района Ярославля отремонтирован фасад здания. На эти цели были израсходованы средства в рамках губернаторского проекта «Решаем вместе» и дотации из городского бюджета.
+</p>                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/v-sele-velikoe-proshla-traditsionnaya-tsarskaya-yarmarka"><img src="/upload/iblock/ede/41n1hwxbebln5mzdk0nvnghl12rj99g4/1.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/v-sele-velikoe-proshla-traditsionnaya-tsarskaya-yarmarka">В селе Великое прошла традиционная «Царская» ярмарка</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">19</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        В минувшие выходные в селе Великое Гаврилов-Ямского района состоялась Великосельская ярмарка. На ней присутствовал депутат Ярославской областной Думы <b>Николай Бирук.</b><b>&nbsp;</b>                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/aleksey-makarov-proveril-khod-remonta-fapa-v-sele-klementevo-uglichskogo-rayona"><img src="/upload/iblock/ac2/gm6dev0g6q7qz7jdsjjjaqxhcb7jhy8j/20220915_114318.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/aleksey-makarov-proveril-khod-remonta-fapa-v-sele-klementevo-uglichskogo-rayona">Алексей Макаров проверил ход ремонта ФАПа в селе Клементьево Угличского района</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">19</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Депутат Ярославской областной Думы&nbsp;<b>Алексей Макаров</b>&nbsp;совместно с главой района&nbsp;<b>Анатолием Курициным</b>&nbsp;и и.о. главного врача ГУЗ «Угличская ЦРБ»&nbsp;<b>Ириной Кутузовой</b>&nbsp;проверили ход ремонтных работ фельдшерско-акушерского пункта в с. Клементьево Угличского района.&nbsp;                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/olga-khitrova-pozdravila-kollektiv-i-uchenikov-ivanovskoy-shkoly-v-borisoglebskom-rayone-so-160-leti"><img src="/upload/iblock/fda/ygpm0ediucbi4jgxik7jrywtybxphzhz/Снимок.JPG" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/olga-khitrova-pozdravila-kollektiv-i-uchenikov-ivanovskoy-shkoly-v-borisoglebskom-rayone-so-160-leti">Ольга Хитрова поздравила коллектив и учеников Ивановской школы в Борисоглебском районе со 160-летием образовательной организации</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">19</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Заместитель председателя - председатель комитета по образованию, туризму, культуре, спорту и делам молодежи &nbsp;<b>Ольга Хитрова</b>&nbsp;поздравила руководство и учеников Ивановской школы, расположенной в Борисоглебском районе, с 160-летием учебного учреждения.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/andrey-shchennikov-proveril-vypolnennye-raboty-po-guber2natorskomu-proektu-reshaem-vmeste"><img src="/upload/iblock/f18/m72yb65d0w50bmnt5lbq8ngxqnniibi5/IMG-20220916-WA0001.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/andrey-shchennikov-proveril-vypolnennye-raboty-po-guber2natorskomu-proektu-reshaem-vmeste">Андрей Щенников проверил выполненные работы по губернаторскому проекту «Решаем вместе»</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">16</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Депутат областной Думы <b>Андрей Щенников</b> ознакомился с результатами работы по губернаторскому проекту «Решаем вместе» в Доме творчества Красноперекопского района. Здесь проведен ремонт санузла по губернаторскому проекту «Решаем вместе».                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/elena-kuznetsova-i-aleksey-yasinskiy-prinyali-uchastie-v-obsuzhdenii-voprosa-po-profilaktike-pravona"><img src="/upload/iblock/e9e/ikxbj86ybwkzkdpiw01kqkrm3l3184tu/250bc8cf-0b8c-4d29-a2ee-bb5f6c827e04.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/elena-kuznetsova-i-aleksey-yasinskiy-prinyali-uchastie-v-obsuzhdenii-voprosa-po-profilaktike-pravona">Елена Кузнецова и Алексей Ясинский приняли участие в обсуждении вопроса по профилактике правонарушений в социально-реабилитационных центрах</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">16</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Сегодня депутаты Ярославской областной Думы&nbsp;<b>Елена Кузнецова&nbsp;</b>и&nbsp;<b>Алексей Ясинский</b>&nbsp;приняли участие в расширенном заседании коллегии департамента труда и социальной поддержки населения Ярославской области.&nbsp;                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/v-sele-novinskoe-nekouzskogo-rayona-skoro-poyavitsya-novyy-fap"><img src="/upload/iblock/935/x64tj7ay0bolh7uqg3d3pjrmzhscsrni/image-15-09-22-07-04-1.jpeg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/v-sele-novinskoe-nekouzskogo-rayona-skoro-poyavitsya-novyy-fap">В селе Новинское Некоузского района скоро появится новый ФАП</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">16</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        В отдаленном уголке области, в селе Новинское Некоузского района, идет строительство нового ФАПа. Ход работ оценила депутат Думы&nbsp;<b>Ольга Хитрова.</b>                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/olga-khitrova-otsenila-kachestvo-remontnykh-rabot-v-nekouzskoy-shkole"><img src="/upload/iblock/1be/bldj4pofuj4o13v6vj4wv3y124eioqtj/image-14-09-22-06-22-1.jpeg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/olga-khitrova-otsenila-kachestvo-remontnykh-rabot-v-nekouzskoy-shkole">Ольга Хитрова оценила качество ремонтных работ в Некоузской школе</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">15</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Депутат Думы <b>Ольга Хитрова</b> посетила Некоузскую среднюю школу, где к началу нового учебного года были проведены ремонтные работы.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/v-sportivnom-zale-tutaevskogo-detskogo-sada-skazka-obnovleno-pokrytie"><img src="/upload/iblock/21d/ihhx02xc12wxjldf7aua6z0xk7ha4lba/image-13-09-22-01-22.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/v-sportivnom-zale-tutaevskogo-detskogo-sada-skazka-obnovleno-pokrytie">В спортивном зале тутаевского детского сада «Сказка» обновлено покрытие</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">12</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Вопрос удалось решить благодаря участию в проекте инициативного бюджетирования «Решаем вместе!». Депутаты областной Думы <b>Юрий Павлов </b>и<b> Алексей Калганов</b> добились выделения из областного бюджета финансирование на проведение работ.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/-v-rybinske-prodolzhaet-rabotu-gubernatorskiy-kontrol"><img src="/upload/iblock/828/av3iwtootb9gzix10l52fwumxsugh2zc/WhatsApp Image 2022-09-11 at 10.05.55.jpeg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/-v-rybinske-prodolzhaet-rabotu-gubernatorskiy-kontrol">﻿﻿﻿В Рыбинске продолжает работу  Губернаторский контроль</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">9</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Депутат&nbsp; областной Думы&nbsp;<b>Лариса Ушакова</b>&nbsp;в составе Губернаторского контроля побывала во дворе домов №16 и №18 по улице 9 мая города Рыбинска. Здесь недавно было завершено благоустройство двора по программе «Наши дворы». Участники контроля оценили качество ремонта и пообщались с жителями.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/v-ugliche-otkryli-novuyu-detskuyu-ploshchadku"><img src="/upload/iblock/d51/0k0g23w40jlblspqsre050pget00xi2v/Победы 5 игровая площадка 09.09.2022. 3.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/v-ugliche-otkryli-novuyu-detskuyu-ploshchadku">В Угличе открыли новую детскую площадку</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">9</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Депутаты областной Думы&nbsp;<b>Алексей Ясинский</b>&nbsp;и&nbsp;<b>Алексей Макаров</b>&nbsp;приняли участие в праздничных мероприятиях и поздравили жителей.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/v-tutaeve-poyavilas-novaya-sportploshchadka"><img src="/upload/iblock/bb3/0qkpe6win3zsob3c8bfk1hre3we4lnm6/p1.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/v-tutaeve-poyavilas-novaya-sportploshchadka">В Тутаеве появилась новая спортплощадка</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">10</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Благодаря двум масштабным программ по комплексному благоустройству дворов &nbsp;«Наши дворы» и «Решаем вместе!». В торжественном открытии принял участие<b>&nbsp;Юрий Павлов.</b>                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/v-krasnoperekopskom-rayone-pristupili-k-remontu-podezdnykh-putey-k-sotsuchrezhdeniyam"><img src="/upload/iblock/44c/kt922114otrzfvy4d734y84jmyegeqje/nFiND_4n88x3j96YATagxCy_ri6Yd4z1NdD0Xq7qIZb3m31PD20HAQgjoE2qvbmYtBLcoqEsH2U0kkyqM632v33t.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/v-krasnoperekopskom-rayone-pristupili-k-remontu-podezdnykh-putey-k-sotsuchrezhdeniyam">В Красноперекопском районе приступили к ремонту подъездных путей к соцучреждениям</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">8</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        В Красноперекопском районе Ярославля начался ремонт подъездных путей к социальным учреждениям. Будет отремонтирована дорога, ведущая к клинической больнице им. Н.А. Семашко, к детской поликлинике № 2, расположенной на ул.8 Марта, к детским садам № 175 и №241.                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/predstaviteli-gorodskogo-otdeleniya-vserossiyskogo-obshchestva-invalidov-posetili-vyatskoe"><img src="/upload/iblock/e36/vou0sly7801a5lj0dhez4f0g6q789urg/WhatsApp Image 2022-09-07 at 22.25.45.jpeg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/predstaviteli-gorodskogo-otdeleniya-vserossiyskogo-obshchestva-invalidov-posetili-vyatskoe">Представители городского отделения Всероссийского общества инвалидов посетили Вятское</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">4</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Экскурсионную поездку помог организовать депутат областной Думы&nbsp;<b>Максим Вахруков.</b>                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4">
+            <div class="blog-box">
+                <div class="news-item-box">
+                    <div class="blog-header">
+                        <a href="/news/andrey-shchennikov-peredal-v-bolnitsu-imeni-semashko-bytovuyu-tekhniku"><img src="/upload/iblock/f43/l9vegbqe0uqgzaizkq4ukskpnj0w04pe/IMG-20220907-WA0014.jpg" class="img-responsive" alt="" style="width: 100%"></a>                        <h5 class="heading">
+                            <a href="/news/andrey-shchennikov-peredal-v-bolnitsu-imeni-semashko-bytovuyu-tekhniku">Андрей Щенников передал в больницу имени Семашко бытовую технику</a>
+                        </h5>
+                        <div class="blog-meta">
+                            <ul class="meta-list">
+                                <li class="posted-on">
+                                                                        Дата :
+                                    <span class="date">7</span>
+                                    <span class="month">сентября</span>
+                                    <span class="year">2022</span>
+                                                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="blog-excerpt">
+                        <div class="blog-excerpt-text" style="overflow: hidden;height: 75px;">
+                        Сегодня депутат Думы<b>&nbsp;Андрей Щенников&nbsp;</b>передал в клиническую больницу имени Семашко оборудование для ординаторских. Всего в медучреждение поступило более трех десятков единиц новой бытовой техники.&nbsp;                        </div>
+                        <div class="newsgradient"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        
+    </div>
+        <ul class="pagination">
+                        <li class="active">
+            <a href="?newsdepute_page=1">1</a>        </li>
+                <li>
+            <a href="?newsdepute_page=2">2</a>        </li>
+                <li>
+            <a href="?newsdepute_page=3">3</a>        </li>
+                <li>
+            <span>...</span>        </li>
+                <li>
+            <a href="?newsdepute_page=54">54</a>        </li>
+                <li>
+            <a href="?newsdepute_page=55">55</a>        </li>
+                <li>
+            <a href="?newsdepute_page=56">56</a>        </li>
+                        <li class="next-page">
+            <a class="glyphicon glyphicon-chevron-right" data-page="2" href="?newsdepute_page=2"></a>
+        </li>
+            </ul>
+        
+
+                </div>
+                <!-- news depute end -->
+
+                <!-- news publish begin -->
+                <div role="tabpanel" class="tab-pane fade" style="padding-top:20px" id="newspublish">
+                    <form method="get">
+                        <div class="row">
+                            <div id="filterCollapseNewspublish" class="collapse row" style="margin-bottom: 20px">
+                                <div class="col-sm-2 col-md-2 col-lg-2"></div>
+                                <div class="col-sm-3 col-md-3 col-lg-3 text-center">
+                                    Дата публикации с: <input type="text" autocomplete="off" name="newspublish_from" value="" class="form-control dpicker" placeholder="21.09.2022">
+                                </div>
+                                <div class="col-sm-2 col-md-2 col-lg-2"></div>
+                                <div class="col-sm-3 col-md-3 col-lg-3 text-center">
+                                    по: <input type="text" autocomplete="off" name="newspublish_to" value="" class="form-control dpicker" placeholder="21.09.2022">
+                                </div>
+                                <div class="col-sm-2 col-md-2 col-lg-2"></div>
+                            </div>
+
+                            <div class="col-sm-10 col-md-11 col-lg-11">
+                                <div style="display: table;" class="input-group">
+                                    <input type="text"  name="newspublish_search" value="" class="form-control">
+                                    <span class="input-group-btn">
+                                        <input type="submit" class="btn btn-primary" value="Поиск">
+                                    </span>
+                                </div>
+                            </div>
+                            <div style="display: table;" class="col-sm-2 col-md-1 col-lg-1 text-right">
+                                <a role="button" data-toggle="collapse" href="#filterCollapseNewspublish" aria-expanded="false" aria-controls="filterCollapseNewspublish" class="btn btn-default">
+                                    <i class="glyphicon glyphicon-tasks"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <input type="hidden" name="newspublish_page" value="1" />
+                    </form>
+                                        
+    <div style="padding-top:20px">
+
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/zp222452"><b>Проект правовового акта</b> О внесении изменения в статью 4 Закона Ярославской области «Об управлении и распоряжении имуществом Ярославской области»</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">21</span>
+                    <span class="month">сентября</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/zp222442"><b>Проект правовового акта</b> О внесении изменений в Закон Ярославской области «Социальный кодекс Ярославской области»</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">21</span>
+                    <span class="month">сентября</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/analytics/reference/otchet_year/2021-2022/22zap5">Об исполнении областного бюджета  за I полугодие 2022 года (Информ.-аналит. записка № 5 от 19.09.2022)</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">19</span>
+                    <span class="month">сентября</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/analytics/inform/antikrizis">Антикризисные меры, принимаемые федеральными и региональными государственными органами в целях предотвращения влияния ухудшения геополитической и экономической ситуации на социально-экономическое положение (на 14.09.2022)</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">16</span>
+                    <span class="month">сентября</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/zp222372"><b>Проект правовового акта</b> О внесении изменений в Закон Ярославской области «Социальный кодекс Ярославской области»</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">15</span>
+                    <span class="month">сентября</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/pp222365"><b>Проект правовового акта</b> О внесении изменений в статьи 26 и 27 Регламента Ярославской областной Думы</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">15</span>
+                    <span class="month">сентября</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/zp222357"><b>Проект правовового акта</b> О внесении изменений в Закон Ярославской области «Об административных правонарушениях»</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">14</span>
+                    <span class="month">сентября</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/rate/220907sv">Сводка предложений на проект нормативного правового акта "О внесении изменений в Закон Ярославской области "Об административных правонарушениях"/07.09.2022</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">7</span>
+                    <span class="month">сентября</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/analytics/inform/6antikrizis">Антикризисные меры, принимаемые федеральными и региональными государственными органами в целях предотвращения влияния ухудшения геополитической и экономической ситуации на социально-экономическое положение (на 07.09.2022)</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">7</span>
+                    <span class="month">сентября</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/initiatives/address/Index220901">Информация об обращениях Ярославской областной Думы 7 созыва</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">2</span>
+                    <span class="month">сентября</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/pp222295"><b>Проект правовового акта</b> О внесении в Государственную Думу Федерального Собрания Российской Федерации в качестве законодательной инициативы проекта федерального закона «О ежегодной денежной выплате в связи с началом учебного года»</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">31</span>
+                    <span class="month">августа</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/pp222273"><b>Проект правовового акта</b> О внесении в Государственную Думу Федерального Собрания Российской Федерации в качестве законодательной инициативы проекта федерального закона «О внесении изменений в Федеральный закон «О страховых пенсиях» в части установлении справедливого порядка перерасчета и возобновления индексации страховых пенсий  работающим пенсионерам</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">30</span>
+                    <span class="month">августа</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/rate/220830uv">Уведомление о разработке предлагаемого правового регулирования в сфере отношений, связанных с охраной окружающей среды (порядок накопления ТКО, предотвращение и ликвидация борщевика Сосновского)/30.08.2022</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">30</span>
+                    <span class="month">августа</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/zp222252"><b>Проект правовового акта</b> О внесении изменения в статью 14 Закона Ярославской области «О гарантиях прав ребенка в Ярославской области»</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">24</span>
+                    <span class="month">августа</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/zp222218"><b>Проект правовового акта</b> О порядке создания специализированных организаций  для оказания помощи лицам, находящимся в состоянии алкогольного, наркотического или иного токсического опьянения</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">16</span>
+                    <span class="month">августа</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/zp222208"><b>Проект правовового акта</b> Об утверждении заключения дополнительного соглашения  к соглашению о софинансировании расходов областного бюджета  и (или) местного бюджета в целях реализации мероприятий  по строительству и (или) реконструкции объектов инфраструктуры</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">12</span>
+                    <span class="month">августа</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/projects/zp222138"><b>Проект правовового акта</b> О социальной выплате на приобретение в собственность жилого помещения на территории Ярославской области лицам, которые относились к категории детей-сирот и детей, оставшихся без попечения родителей, лиц из числа детей-сирот и детей, оставшихся без попечения родителей, и достигли возраста 23 лет</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">22</span>
+                    <span class="month">июля</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/laws/z22037"><b>Правовой акт</b> О внесении изменения в Закон Ярославской области «О прогнозном плане (программе) приватизации имущества, находящегося в собственности Ярославской области, на 2021 – 2023 годы»</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">7</span>
+                    <span class="month">июля</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/laws/z22036"><b>Правовой акт</b> О внесении изменений в Закон Ярославской области «О депутате Ярославской областной Думы»</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">7</span>
+                    <span class="month">июля</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+                <!-- start item -->
+        <div class="blog-text">
+            <h4><a href="/activity/laws/z22035"><b>Правовой акт</b> О внесении изменений в статьи 1 и 3 Закона Ярославской области «О перераспределении между органами местного самоуправления муниципальных образований Ярославской области и органами государственной власти Ярославской области полномочий в области градостроительной деятельности»</a></h4>
+            <ul class="meta-list">
+                <li class="posted-on">Дата :
+                    <span class="date">7</span>
+                    <span class="month">июля</span>
+                    <span class="year">2022</span>
+                </li>
+            </ul>
+        </div>
+        <!-- end item -->
+        
+    </div>
+            <ul class="pagination">
+                                        <li class="active">
+                    <a href="?newspublish_page=1">1</a>                </li>
+                            <li>
+                    <a href="?newspublish_page=2">2</a>                </li>
+                            <li>
+                    <a href="?newspublish_page=3">3</a>                </li>
+                            <li>
+                    <span>...</span>                </li>
+                            <li>
+                    <a href="?newspublish_page=135">135</a>                </li>
+                            <li>
+                    <a href="?newspublish_page=136">136</a>                </li>
+                            <li>
+                    <a href="?newspublish_page=137">137</a>                </li>
+                                        <li class="next-page">
+                    <a class="glyphicon glyphicon-chevron-right" data-page="2" href="?newspublish_page=2"></a>
+                </li>
+                    </ul>
+    
+
+
+                </div>
+                <!-- news publish end -->
+
+            </div>
+            <!-- tabs content end -->
+
+        </div>
+
+        <!--
+        <div style="margin-top:50px" class="row">
+			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+				<div class="panel-body-links">
+
+
+					<div id="carousel-1" class="carousel slide" data-interval="false" data-ride="carousel" data-pause="hover">
+
+						<div class="carousel-inner">
+
+
+                            <div class="item active">
+                                <div id="imp" class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
+                                    <div class="thumbnail">
+                                        <a href=""><img class="img-responsive" src="images/230320kon6.jpg"></a>
+                                    </div>
+                                </div>
+
+                                <div id="imp" class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
+                                    <div class="thumbnail">
+                                        <a href=""><img class="img-responsive" src="images/230320kon6.jpg"></a>
+                                    </div>
+                                </div>
+
+                                <div id="imp" class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
+                                    <div class="thumbnail">
+                                        <a href=""><img class="img-responsive" src="images/230320kon6.jpg"></a>
+                                    </div>
+                                </div>
+
+                                <div id="imp" class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
+                                    <div class="thumbnail">
+                                        <a href=""><img class="img-responsive" src="images/230320kon6.jpg"></a>
+                                    </div>
+                                </div>
+							</div>
+
+                            <div class="item">
+                                <div id="imp" class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
+                                <div class="thumbnail">
+                                    <a href=""><img class="img-responsive" src="images/230320kon6.jpg"></a>
+                                </div>
+                                </div>
+
+                                <div id="imp" class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
+                                    <div class="thumbnail">
+                                         <a href=""><img class="img-responsive" src="images/230320kon6.jpg"></a>
+                                    </div>
+                                </div>
+
+                                <div id="imp" class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
+                                <div class="thumbnail">
+                                    <a href=""><img class="img-responsive" src="images/230320kon6.jpg"></a>
+                                </div>
+                                </div>
+
+                                <div id="imp" class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
+                                <div class="thumbnail">
+                                    <a href=""><img class="img-responsive" src="images/230320kon6.jpg"></a>
+                                </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+						<a id="ctrl" href="#carousel-1" class="left-links carousel-control" data-slide="prev">
+							<span class="glyphicon glyphicon-chevron-left"></span>
+					    </a>
+
+						<a id="ctrl" href="#carousel-1" class="right-links carousel-control" data-slide="next">
+							<span class="glyphicon glyphicon-chevron-right"></span>
+						</a>
+
+					</div>
+
+				</div>
+			</div>
+		</div> -->
+	</div>
+
+
+
+
+                                            </div>
+                    <!-- Content end -->
+
+                    <!-- Right column begin -->
+                    <div id="colright" class="col-md-3">
+
+                                                <!-- Chairman info begin -->
+                            
+    <p class="doctor-img" style="text-align: center;">
+ <img width="199" alt="Borovitskiy.jpg" src="/upload/medialibrary/2bd/Borovitskiy.jpg" height="205" title="Borovitskiy.jpg"><br>
+</p>
+<p style="text-align: center;">
+ <a href="http://www.yarduma.ru/structure/manage/">Председатель</a><br>
+ <a href="http://www.yarduma.ru/structure/manage/">Ярославской областной Думы</a><br>
+</p>
+<p class="doctor-name">
+</p>
+<p style="text-align: center;">
+</p>
+<p>
+</p>
+<hr class="hr-1">
+<div class="doctor-details text-center">
+	<p style="font-size:12px">
+ <a href="http://www.yarduma.ru/structure/manage/"></a>
+	</p>
+	<p style="text-align: center;">
+		<br>
+	</p>
+	<p style="text-align: center;">
+		<b><a href="/analytics/inform/antikrizis"><span style="color: #ff0000;">АНТИКРИЗИСНЫЕ МЕРЫ</span></a></b>
+	</p>
+	<b><a href="/analytics/inform/antikrizis"> </a></b>
+	<p>
+		<b><a href="/analytics/inform/antikrizis"> </a></b>
+	</p>
+	<b><a href="/analytics/inform/antikrizis"> </a></b>
+</div>
+<b><a href="/analytics/inform/antikrizis"></a></b> <br>
+            
+
+                        <!-- Chairman info end -->
+                        
+                        <!-- Calendar begin -->
+                        <section style="margin:20px 0; min-height: 250px" id="calendar_section">
+                            
+<table class="cal">
+    <script type="text/javascript">
+        var calendarFilter = false    </script>
+    <caption>
+        <span class="prev"><a class="calendar_paging" data-page="prev" href="/?calendar_prev">←</a></span>
+        <span class="next"><a class="calendar_paging" data-page="next" href="/?calendar_next">→</a></span>
+        Сентябрь 2022    </caption>
+    <thead>
+    <tr>
+        <th>Пн</th>
+        <th>Вт</th>
+        <th>Ср</th>
+        <th>Чт</th>
+        <th>Пт</th>
+        <th>Сб</th>
+        <th>Вс</th>
+    </tr>
+    </thead>
+    <tbody>
+        <tr>
+                    <td class="off">
+                <span                                  >
+                    29                </span>
+            </td>
+                    <td class="off">
+                <span                                  >
+                    30                </span>
+            </td>
+                    <td class="off">
+                <span                                  >
+                    31                </span>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/01.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Участие в праздничных мероприятиях, посвящённых Дню знаний"                 style="background: #babcc7">
+                    1                </a>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/02.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Выездное совещание комитета Ярославской областной Думы по жилищно-коммунальному комплексу, энергетике, экологии и природопользованию на объекты АО «Ярославльводоканал» по вопросу подготовки к осенне-зимнему отопительному периоду 2022-2023 годов"                 style="background: #babcc7">
+                    2                </a>
+            </td>
+                    <td>
+                <span                                  >
+                    3                </span>
+            </td>
+                    <td>
+                <span                                  >
+                    4                </span>
+            </td>
+            </tr>
+        <tr>
+                    <td>
+                <span                                  >
+                    5                </span>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/06.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Совещание по проекту закона яо  «Об утверждении заключения доп. соглашения к соглашению о софинансировании расходов областного бюджета и (или) местного бюджета в целях реализации мероприятий по строительству и (или) реконструкции объектов инфраструктуры»; Участие в заседании расширенного Правления Ассоциации «Экономический Совет Ярославской области»"                 style="background: linear-gradient(to top, #c6c5cc 50%, #babcc7 50%)">
+                    6                </a>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/07.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Участие в торжественном открытии детской школы искусств имени В.Н. Городовской"                 style="background: #babcc7">
+                    7                </a>
+            </td>
+                    <td>
+                <span                                  >
+                    8                </span>
+            </td>
+                    <td>
+                <span                                  >
+                    9                </span>
+            </td>
+                    <td>
+                <span                                  >
+                    10                </span>
+            </td>
+                    <td>
+                <span                                  >
+                    11                </span>
+            </td>
+            </tr>
+        <tr>
+                    <td>
+                <span                                  >
+                    12                </span>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/13.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Заседание комитета по жилищно-коммунальному комплексу, энергетике, экологии и природопользованию; Заседание комитета Ярославской областной Думы по здравоохранению; Заседание комитета Ярославской областной Думы по аграрной политике"                 style="background: #df6262">
+                    13                </a>
+            </td>
+                    <td>
+                <span                                  >
+                    14                </span>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/15.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Участие в заседании Собрания депутатов Пошехонского МР"                 style="background: #babcc7">
+                    15                </a>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/16.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Заседание комитета Ярославской областной Думы по градостроительству, транспорту, безопасности и качеству автомобильных дорог"                 style="background: #df6262">
+                    16                </a>
+            </td>
+                    <td>
+                <span                                  >
+                    17                </span>
+            </td>
+                    <td>
+                <span                                  >
+                    18                </span>
+            </td>
+            </tr>
+        <tr>
+                    <td class=" date">
+                <a href="/activity/events/19.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Участие в торжественной церемонии вступления в должность Губернатора Ярославской области "                 style="background: #cecdd8">
+                    19                </a>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/20.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Заседание комитета Ярославской областной Думы по бюджету, финансам и налоговой политике; Внеочередное заседание комитета Ярославской областной Думы по образованию, культуре, туризму, спорту и делам молодежи; Заседание комитета Ярославской областной Думы по социальной, демографической политике, труду и занятости; Заседание комитета Ярославской областной Думы по экономической политике, инвестициям, промышленности и предпринимательству; Заседание Совета Ярославской областной Думы"                 style="background: linear-gradient(to top, #df6262 50%, #babcc7 50%)">
+                    20                </a>
+            </td>
+                    <td class=" active date">
+                <a href="/activity/events/21.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Выездное совещание комитета Ярославской областной Думы по жилищно-коммунальному комплексу, энергетике, экологии и природопользованию по вопросу выполнения капитального ремонта общедомового имущества в многоквартирных домах г. Ростова"                 style="background: #df6262">
+                    21                </a>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/22.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Выездное заседание рабочей группы по контролю качества выполнения работ по строительству, ремонту и содержанию дорог при комитете Ярославской областной Думы по градостроительству, транспорту, безопасности и качеству автомобильных дорог; Участие в заседании Собрания представителей Гаврилов-Ямского МР ; Участие в заседании Попечительского Совета Регионального фонда содей-ствия капитальному ремонту многоквартирных домов Ярославской области; Участие в  работе комиссии по координации работы по противодействию коррупции в Ярославской области (в режиме ВКС)"                 style="background: linear-gradient(to top, #d8abab 50%, #cecdd8 50%)">
+                    22                </a>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/23.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Заседание комитета Ярославской областной Думы по законодательству, вопросам государственной власти и местного самоуправления; Заседание комитета Ярославской областной Думы по депутатской деятельности, правопорядку и информационной политике"                 style="background: #df6262">
+                    23                </a>
+            </td>
+                    <td>
+                <span                                  >
+                    24                </span>
+            </td>
+                    <td>
+                <span                                  >
+                    25                </span>
+            </td>
+            </tr>
+        <tr>
+                    <td>
+                <span                                  >
+                    26                </span>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/27.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Очередное заседание Ярославской областной Думы; Заседание комитета Ярославской областной Думы по депутатской деятельности, правопорядку и информационной политике"                 style="background: linear-gradient(to top, #2e81d0 50%, #df6262 50%)">
+                    27                </a>
+            </td>
+                    <td>
+                <span                                  >
+                    28                </span>
+            </td>
+                    <td class=" date">
+                <a href="/activity/events/29.09.2022"                  data-toggle="tooltip" data-placement="top" data-original-title="Участие в заседании Муниципального Совета Тутаевского МР; Участие в заседании Думы  Угличского МР ; Участие в заседании Думы Ростовского МР ; Участие в заседании Муниципального Совета Ярославского МР; Участие в заседании Муниципального Совета Рыбинского МР; Участие в заседании Переславль-Залесской городской Думы; Участие в заседании Собрания депутатов Мышкинского МР"                 style="background: linear-gradient(to top, #cecdd8 50%, #babcc7 50%)">
+                    29                </a>
+            </td>
+                    <td>
+                <span                                  >
+                    30                </span>
+            </td>
+                    <td class="off">
+                <span                                  >
+                    1                </span>
+            </td>
+                    <td class="off">
+                <span                                  >
+                    2                </span>
+            </td>
+            </tr>
+        </tbody>
+</table>
+
+
+                        </section>
+                        <!-- Calendar end -->
+
+                        <!-- Accordion begin -->
+                        <div class="lk" id="accordion1">
+                            <div class="panel-group">
+
+                                
+    <!-- Live translation begin -->
+
+    <div class="panel panel-default">
+        <div class="panel-heading">
+            <h4 class="panel-title">
+                <a role="button" href="#collapse-broadcast" data-parent="#accordion1" data-toggle="collapse">Трансляция заседаний</a>
+            </h4>
+        </div>
+        <div id="collapse-broadcast" class="panel-collapse collapse in">
+            <div class="panel-body">
+                <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                    <p>Дата трансляции: 23.09.2022 10:00:00</p>
+                    <p> <a href="/activity/events/0209227">Заседание комитета Ярославской областной Думы по законодательству, вопросам государственной власти и местного самоуправления 23.09.2022</a></p>                    <p>
+	 Прямая трансляция начинается за 5 минут до начала&nbsp;заседания.
+</p>
+<p>
+	 Для просмотра трансляции используйте ссылку - <a href="mms://46.229.182.242/sovesch">Online трансляция для Windows Media Player<br>
+ </a> или смотрите трансляцию в YouTube <br>
+	 <iframe width="187" height="105" src="https://www.youtube.com/embed/5nVQ6VgDczI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</p>                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Live translation end -->
+
+
+
+
+
+                                <!-- Today begin -->
+                                
+
+                                <!-- Today end -->
+
+                                <!-- Projects begin -->
+
+    <div class="panel panel-default">
+        <div class="panel-heading">
+            <h4 class="panel-title">
+                <a href="#collapse-projects" data-parent="#accordion1" data-toggle="collapse">Новые проекты правовых актов</a>
+            </h4>
+        </div>
+        <div id="collapse-projects" class="panel-collapse collapse in">
+            <div class="panel-body">
+                <div>
+                    <div class="lk">
+                                            <div class="blog-header">
+                            <em>Проект закона</em>
+                            <h4 class="heading">
+                                <a href="/activity/projects/zp222452">О внесении изменения в статью 4 Закона Ярославской области «Об управлении и распоряжении имуществом Ярославской области»</a></h4>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on"><b>Дата :</b>
+                                        <span class="date">21</span>
+                                        <span class="month">сентября</span>
+                                        <span class="year">2022</span>
+                                    </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                            <div class="blog-header">
+                            <em>Проект закона</em>
+                            <h4 class="heading">
+                                <a href="/activity/projects/zp222442">О внесении изменений в Закон Ярославской области «Социальный кодекс Ярославской области»</a></h4>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on"><b>Дата :</b>
+                                        <span class="date">20</span>
+                                        <span class="month">сентября</span>
+                                        <span class="year">2022</span>
+                                    </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                            <div class="blog-header">
+                            <em>Проект закона</em>
+                            <h4 class="heading">
+                                <a href="/activity/projects/zp222372">О внесении изменений в Закон Ярославской области «Социальный кодекс Ярославской области»</a></h4>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on"><b>Дата :</b>
+                                        <span class="date">14</span>
+                                        <span class="month">сентября</span>
+                                        <span class="year">2022</span>
+                                    </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                        </div>
+                </div>
+                <div class="text-right">
+                    <a href="/activity/projects/">Далее <i class="fa fa-angle-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+                                <!-- Projects end -->
+
+                                <!-- Laws begin -->
+                                
+    <div class="panel panel-default">
+        <div class="panel-heading">
+            <h4 class="panel-title">
+                <a href="#collapse-laws" data-parent="#accordion1" data-toggle="collapse">Правовые акты</a>
+            </h4>
+        </div>
+        <div id="collapse-laws" class="panel-collapse collapse in">
+            <div class="panel-body">
+                <div>
+                    <div class="lk">
+                                                    <div class="blog-header">
+                                <em>Постановление</em>
+                                <h4 class="heading">
+                                    <a href="/activity/laws/p22121">О досрочном прекращении полномочий депутата Ярославской областной Думы седьмого созыва Фомичева Романа Юрьевича</a></h4>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on"><b>Дата :</b>
+                                            <span class="date">28</span>
+                                            <span class="month">июня</span>
+                                            <span class="year">2022</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                                                    <div class="blog-header">
+                                <em>Постановление</em>
+                                <h4 class="heading">
+                                    <a href="/activity/laws/p22122">О назначении Шириновой Эльмиры Рзахановны на должность мирового судьи в Красноперекопский судебный район г. Ярославля на судебный участок № 2</a></h4>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on"><b>Дата :</b>
+                                            <span class="date">28</span>
+                                            <span class="month">июня</span>
+                                            <span class="year">2022</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                                                    <div class="blog-header">
+                                <em>Постановление</em>
+                                <h4 class="heading">
+                                    <a href="/activity/laws/p22123">Об избрании на должность заместителя председателя комитета Ярославской областной Думы по жилищно-коммунальному комплексу, энергетике, экологии и природопользованию</a></h4>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on"><b>Дата :</b>
+                                            <span class="date">28</span>
+                                            <span class="month">июня</span>
+                                            <span class="year">2022</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                                            </div>
+                </div>
+                <div class="text-right">
+                    <a href="/activity/laws/">Далее <i class="fa fa-angle-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+                                <!-- Laws end -->
+
+                                <!-- Links begin -->
+                                
+                                <div class="panel panel-default">
+                                    <div class="panel-heading">
+                                        <h4 class="panel-title">
+                                            <a href="#collapse_links_block" data-parent="#accordion1" data-toggle="collapse">Ссылки</a>
+                                        </h4>
+                                    </div>
+                                    <div id="collapse_links_block" class="panel-collapse collapse in">
+                                        <div class="panel-body">
+                                            <p class="news-item">
+                                                                                                    <a href="http://yarregion.ru/" tatget="_blank" title="Портал органов государственной власти Ярославской области" target="_blank">
+                                                                                                                    <img class="img-responsive" src="/upload/iblock/5d3/5d3b8dd0f7336e185b07c18533039bdf.gif" />
+                                                                                                            </a><br />
+                                                                                                    <a href="http://www.kremlin.ru/" tatget="_blank" title="Президент Российской Федерации" target="_blank">
+                                                                                                                    <img class="img-responsive" src="/upload/iblock/41f/41fece559e39cc9da0c9df85b4aa937c.gif" />
+                                                                                                            </a><br />
+                                                                                                    <a href="http://duma.gov.ru/" tatget="_blank" title="Государственная Дума Федерального Собрания Российской Федерации" target="_blank">
+                                                                                                                    <img class="img-responsive" src="/upload/iblock/dc4/dc43b1bee1074da74aa47c205e428231.jpg" />
+                                                                                                            </a><br />
+                                                                                                    <a href="http://www.council.gov.ru/" tatget="_blank" title="Совет Федерации Федерального Собрания Российской Федерации" target="_blank">
+                                                                                                                    <img class="img-responsive" src="/upload/iblock/3fc/3fc51f825c78e809cc1dd65538c9eb68.png" />
+                                                                                                            </a><br />
+                                                                                                    <a href="https://opyo.yarregion.ru/" tatget="_blank" title="Общественная палата Ярославской области" target="_blank">
+                                                                                                                    <img class="img-responsive" src="/upload/iblock/e76/e766e1b151217e6d601dab44bf66ad10.jpg" />
+                                                                                                            </a><br />
+                                                                                                    <a href="http://www.yaroslavl.vybory.izbirkom.ru/ik/" tatget="_blank" title="Избирательная комиссия Ярославской области" target="_blank">
+                                                                                                                    <img class="img-responsive" src="/upload/iblock/56a/56a4aa6b1cfe413d1aac1e01f8922866.jpg" />
+                                                                                                            </a><br />
+                                                                                                    <a href="https:/www.gosuslugi.ru/" tatget="_blank" title="Единый портал государственных и муниципальных услуг (функций)" target="_blank">
+                                                                                                                    <img class="img-responsive" src="/upload/iblock/103/103de2c99a3a1c0d828dfbf95cf1f472.jpg" />
+                                                                                                            </a><br />
+                                                                                                    <a href="http://pravo.gov.ru/" tatget="_blank" title="Официальный интернет-портал правовой информации" target="_blank">
+                                                                                                                    <img class="img-responsive" src="/upload/iblock/aed/aed50034558c9910880c0c5e13d34dfd.png" />
+                                                                                                            </a><br />
+                                                                                                    <a href="http://pravo.minjust.ru/" tatget="_blank" title="Правовой портал Нормативные правовые акты в Российской Федерации" target="_blank">
+                                                                                                                    <img class="img-responsive" src="/upload/iblock/2f6/2f63093a02e183a93c0754927f6fa162.png" />
+                                                                                                            </a><br />
+                                                                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+                                <!-- Links end -->
+
+                            </div>
+                        </div>
+                        <!-- Accordion end -->
+
+                    </div>
+                    <!-- Right column end -->
+
+                </div>
+            </div>
+            <!-- Middle part end -->
+
+        </div>
+        <!-- Container end -->
+
+        <!-- Bottom menu 1 begin -->
+        <div style="background-color: #106fab; padding:40px 0px; margin-top:20px">
+            <div style="background: none" class="container">
+                <div class="row">
+
+                    
+<div class="col-md-12">
+                <div style="border-right:1px solid #FFF" class="col-xs-12 col-sm-3 col-md-3 col-lg-3">
+        <div class="box">
+            <div class="caption">
+                <p><img style="margin:0 auto" class="img-responsive" src="/bitrix/templates/duma/images/bottom_anticor.png"></p>
+                <p><a href="/anticor/">Противодействие коррупции</a></p>
+            </div>
+        </div>
+    </div>
+                <div style="border-right:1px solid #FFF" class="col-xs-12 col-sm-3 col-md-3 col-lg-3">
+        <div class="box">
+            <div class="caption">
+                <p><img style="margin:0 auto" class="img-responsive" src="/bitrix/templates/duma/images/bottom_supply.png"></p>
+                <p><a href="/supply/">Закупки</a></p>
+            </div>
+        </div>
+    </div>
+                <div style="border-right:1px solid #FFF" class="col-xs-12 col-sm-3 col-md-3 col-lg-3">
+        <div class="box">
+            <div class="caption">
+                <p><img style="margin:0 auto" class="img-responsive" src="/bitrix/templates/duma/images/bottom_budget_use.png"></p>
+                <p><a href="/budget_use/">Использование бюджетных средств</a></p>
+            </div>
+        </div>
+    </div>
+                <div style="border-right:1px solid #FFF" class="col-xs-12 col-sm-3 col-md-3 col-lg-3">
+        <div class="box">
+            <div class="caption">
+                <p><img style="margin:0 auto" class="img-responsive" src="/bitrix/templates/duma/images/bottom_vacancies.png"></p>
+                <p><a href="/vacancies/">Вакансии</a></p>
+            </div>
+        </div>
+    </div>
+    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Bottom menu 1 end -->
+
+        <!-- Map, bottom menu 2 begin -->
+        <div style="background:#f7f7f7" class="navbar-static-bottom navbar-inverse">
+            <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A415a9ebb8f3e22eb806b1f13fda219e8a44d92c970f8a3a9f5acf5c5add9d94e&amp;source=constructor" width="100%" height="450" frameborder="0"></iframe>
+            <div style="background:#f7f7f7" class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <ul style="padding:10px 0" class="nav nav-pills">
+            <li role="presentation"><a href="/useful/">Полезные ссылки</a></li>
+            <li role="presentation"><a href="/symbols/">Символика Ярославской области</a></li>
+            <li role="presentation"><a href="/search/">Поиск</a></li>
+            <li role="presentation"><a href="/sitemap/">Карта сайта</a></li>
+            <li role="presentation"><a href="/contacts/forpresse/copyright/">Об использовании информации сайта</a></li>
+    </ul>
+                        <hr style="border-color:#000">
+
+                        <div style="padding:10px 0" class="col-xs-6 col-sm-6  col-md-6 col-lg-6">
+                            Ярославская областная Дума<br>
+ Контакты для справок: (4852) 40-18-13,&nbsp;<a href="mailto:duma@adm.yar.ru">duma@duma.yar.ru</a><br>
+ Контакты по вопросам работы сайта: (4852) 40-10-33, 40-10-35,&nbsp;<a href="mailto:duma@adm.yar.ru">duma@duma.yar.ru</a>&nbsp; &nbsp;<br>
+COPYRIGHT © 2022. Сайт Ярославской областной Думы.                        </div>
+
+                        <div style="padding:10px 0" class="col-xs-6 col-sm-6  col-md-6 col-lg-6 text-right">
+                            Создание и продвижение сайтов <a href="http://pixelsblend.ru">Pixelsblend.ru</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a id="back-to-top" href="#" class="btn btn-primary btn-lg back-to-top" role="button" title="" data-toggle="tooltip" data-placement="left" aria-describedby="tooltip311491" style="display: block;" data-original-title=""><span class="glyphicon glyphicon-chevron-up"></span></a><div class="tooltip fade left in" role="tooltip" id="tooltip311491" style="top: 0px; left: -67px; display: block;"><div class="tooltip-arrow" style="top: 0%;"></div></div>
+        </div>
+        <!-- Map, bottom menu 2 end -->
+
+        <script type="text/javascript" src="/bitrix/templates/duma/js/jquery.min.1.11.3.js"></script>
+        <script type="text/javascript" src="/bitrix/templates/duma/js/jquery-ui.min.js"></script>
+        <script type="text/javascript" src="/bitrix/templates/duma/js/i18n/datepicker.ru.js"></script>
+        <script type="text/javascript" src="/bitrix/templates/duma/js/bootstrap.js"></script>
+        <script type="text/javascript" src="/bitrix/templates/duma/js/scroltotop.js"></script>
+        <!-- <script type="text/javascript" src="/bitrix/templates/duma/js/countdown.js"></script> -->
+        <script type="text/javascript" src="/bitrix/templates/duma/js/salvattore.min.js"></script>
+        <script type="text/javascript" src="/bitrix/templates/duma/js/jquery.magnific-popup.min.js"></script>
+        <script type="text/javascript" src="/bitrix/templates/duma/js/uhpv.js"></script>
+        <script type="text/javascript" src="/local/components/site/js/photos.js"></script>
+        <script type="text/javascript" src="/local/components/site/js/postloadtabs.js"></script>
+        <script type="text/javascript" src="/local/components/calendar/js/calendar.js"></script>
+                                <script type="text/javascript" src="/local/components/site/js/news.js"></script>
+                    
+        <script type="text/javascript">
+            $(document).ready(function(){
+                
+
+            });
+        </script>
+
+	</div>
+</body>
+</html>
